@@ -1,0 +1,1 @@
+Descripción de las pruebas de la clase integer.
